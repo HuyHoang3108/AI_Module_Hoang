@@ -1,0 +1,14 @@
+*.class
+bin/
+out/
+target/
+build/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+.vscode/
+.env
+*.key
+*.log
